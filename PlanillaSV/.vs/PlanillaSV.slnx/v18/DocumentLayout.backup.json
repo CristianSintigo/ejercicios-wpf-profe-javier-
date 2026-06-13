@@ -1,0 +1,83 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\crist\\Downloads\\PlanillaSV\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{05047BD2-6FDF-F6A7-3E20-8915BEFF0A91}|PlanillaSV\\PlanillaSV.csproj|c:\\users\\crist\\downloads\\planillasv\\planillasv\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{05047BD2-6FDF-F6A7-3E20-8915BEFF0A91}|PlanillaSV\\PlanillaSV.csproj|solutionrelative:planillasv\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05047BD2-6FDF-F6A7-3E20-8915BEFF0A91}|PlanillaSV\\PlanillaSV.csproj|c:\\users\\crist\\downloads\\planillasv\\planillasv\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05047BD2-6FDF-F6A7-3E20-8915BEFF0A91}|PlanillaSV\\PlanillaSV.csproj|solutionrelative:planillasv\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05047BD2-6FDF-F6A7-3E20-8915BEFF0A91}|PlanillaSV\\PlanillaSV.csproj|c:\\users\\crist\\downloads\\planillasv\\planillasv\\conceptoplanilla.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05047BD2-6FDF-F6A7-3E20-8915BEFF0A91}|PlanillaSV\\PlanillaSV.csproj|solutionrelative:planillasv\\conceptoplanilla.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05047BD2-6FDF-F6A7-3E20-8915BEFF0A91}|PlanillaSV\\PlanillaSV.csproj|c:\\users\\crist\\downloads\\planillasv\\planillasv\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{05047BD2-6FDF-F6A7-3E20-8915BEFF0A91}|PlanillaSV\\PlanillaSV.csproj|solutionrelative:planillasv\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\crist\\Downloads\\PlanillaSV\\PlanillaSV\\App.xaml",
+              "RelativeDocumentMoniker": "PlanillaSV\\App.xaml",
+              "ToolTip": "C:\\Users\\crist\\Downloads\\PlanillaSV\\PlanillaSV\\App.xaml",
+              "RelativeToolTip": "PlanillaSV\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-13T02:54:16.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConceptoPlanilla.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\Downloads\\PlanillaSV\\PlanillaSV\\ConceptoPlanilla.cs",
+              "RelativeDocumentMoniker": "PlanillaSV\\ConceptoPlanilla.cs",
+              "ToolTip": "C:\\Users\\crist\\Downloads\\PlanillaSV\\PlanillaSV\\ConceptoPlanilla.cs",
+              "RelativeToolTip": "PlanillaSV\\ConceptoPlanilla.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T17:02:07.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\crist\\Downloads\\PlanillaSV\\PlanillaSV\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "PlanillaSV\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\crist\\Downloads\\PlanillaSV\\PlanillaSV\\MainWindow.xaml",
+              "RelativeToolTip": "PlanillaSV\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-12T17:01:20.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\Downloads\\PlanillaSV\\PlanillaSV\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PlanillaSV\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\crist\\Downloads\\PlanillaSV\\PlanillaSV\\MainWindow.xaml.cs",
+              "RelativeToolTip": "PlanillaSV\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAqwBwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T17:01:13.602Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

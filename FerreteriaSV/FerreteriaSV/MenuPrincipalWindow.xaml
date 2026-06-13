@@ -1,0 +1,59 @@
+﻿<Window x:Class="FerreteriaSV.MenuPrincipalWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="FerreteríaSV ERP"
+        Height="450"
+        Width="500"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        FontFamily="Segoe UI">
+
+    <Grid Background="#F5F5F5">
+
+        <StackPanel VerticalAlignment="Center"
+                    HorizontalAlignment="Center">
+
+            <TextBlock Text="FerreteríaSV ERP"
+                       FontSize="28"
+                       FontWeight="Bold"
+                       HorizontalAlignment="Center"
+                       Margin="0,0,0,10"/>
+
+            <TextBlock Text="Menú de ejercicios"
+                       FontSize="16"
+                       HorizontalAlignment="Center"
+                       Margin="0,0,0,30"/>
+
+            <Button x:Name="btnEj1"
+                    Content="Ejercicio 01 - Login"
+                    Width="280"
+                    Height="45"
+                    Margin="5"
+                    Click="btnEj1_Click"/>
+
+            <Button x:Name="btnEj2"
+                    Content="Ejercicio 02 - Registro Clientes"
+                    Width="280"
+                    Height="45"
+                    Margin="5"
+                    Click="btnEj2_Click"/>
+
+            <Button x:Name="btnEj3"
+                    Content="Ejercicio 03 - Punto de Venta"
+                    Width="280"
+                    Height="45"
+                    Margin="5"
+                    Click="btnEj3_Click"/>
+
+            <Button x:Name="btnEj4"
+                    Content="Ejercicio 04 - Inventario"
+                    Width="280"
+                    Height="45"
+                    Margin="5"
+                    Click="btnEj4_Click"/>
+
+        </StackPanel>
+
+    </Grid>
+
+</Window>

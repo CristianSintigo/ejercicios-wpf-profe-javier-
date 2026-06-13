@@ -1,0 +1,92 @@
+﻿<Window x:Class="PlanillaSV.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Calculadora de Planilla"
+        Height="650"
+        Width="800">
+
+    <Grid Margin="10">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Nombre Completo"/>
+        <TextBox x:Name="txtNombre"
+                 Margin="0,25,0,10"
+                 Height="25"/>
+
+        <StackPanel Grid.Row="1">
+
+            <TextBlock Text="Cargo"/>
+            <TextBox x:Name="txtCargo"
+                     Height="25"/>
+
+            <TextBlock Text="Salario Base"/>
+            <TextBox x:Name="txtSalario"
+                     Height="25"/>
+
+            <TextBlock Text="Bonificación"/>
+            <TextBox x:Name="txtBonificacion"
+                     Height="25"
+                     Text="0.00"/>
+
+            <TextBlock Text="Comisiones"/>
+            <TextBox x:Name="txtComision"
+                     Height="25"
+                     Text="0.00"/>
+            
+            
+
+        </StackPanel>
+
+        <DataGrid x:Name="dgPlanilla"
+                  Grid.Row="4"
+                  Margin="0,10"
+                  IsReadOnly="True"
+                  AutoGenerateColumns="True"/>
+
+        <StackPanel Grid.Row="5">
+
+            <TextBlock Text="Salario Líquido"
+                       FontWeight="Bold"/>
+
+            <TextBlock x:Name="lblLiquido"
+                       FontSize="28"
+                       Foreground="Blue"
+                       FontWeight="Bold"
+                       Text="$ 0.00"/>
+
+            <StackPanel Orientation="Horizontal">
+
+                <Button x:Name="btnCalcular"
+                        Content="Calcular"
+                        Width="100"
+                        Margin="5"
+                        Click="btnCalcular_Click"/>
+
+                <Button x:Name="btnLimpiar"
+                        Content="Limpiar"
+                        Width="100"
+                        Margin="5"
+                        Click="btnLimpiar_Click"/>
+
+                <Button x:Name="btnImprimir"
+                        Content="Imprimir Boleta"
+                        Width="120"
+                        Margin="5"
+                        IsEnabled="False"
+                        Click="btnImprimir_Click"/>
+
+            </StackPanel>
+
+        </StackPanel>
+
+    </Grid>
+
+</Window>

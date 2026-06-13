@@ -1,0 +1,174 @@
+﻿<Window x:Class="FerreteriaSV.PuntoVentaWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Punto de Venta"
+        Height="810"
+        Width="1108"
+        WindowStartupLocation="CenterScreen"
+        FontFamily="Segoe UI">
+
+    <Grid Margin="15">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Encabezado -->
+
+        <StackPanel Grid.Row="0">
+
+            <TextBlock Text="Nueva Venta #00424"
+                       FontSize="24"
+                       FontWeight="Bold"/>
+
+            <TextBlock Text="Vendedor: María José H."
+                       Foreground="Gray"/>
+
+        </StackPanel>
+
+        <!-- Cliente y búsqueda -->
+
+        <Grid Grid.Row="1" Margin="0,20,0,20">
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="2*"/>
+                <ColumnDefinition Width="2*"/>
+                <ColumnDefinition Width="100"/>
+                <ColumnDefinition Width="120"/>
+            </Grid.ColumnDefinitions>
+
+            <TextBox x:Name="txtCliente"
+                     Text="Construcciones Lourdes S.A."
+                     Height="35"
+                     Margin="5"/>
+
+            <TextBox x:Name="txtBuscar"
+         Grid.Column="1"
+         Height="35"
+         Margin="5"
+         KeyDown="txtBuscar_KeyDown"/>
+
+
+            <TextBox x:Name="txtCantidad"
+                     Grid.Column="2"
+                     Text="1"
+                     Height="35"
+                     Margin="5"/>
+
+            <Button x:Name="btnAgregar"
+                    Grid.Column="3"
+                    Content="+ Agregar"
+                    Margin="5"
+                    Click="btnAgregar_Click"/>
+
+        </Grid>
+
+        <!-- DataGrid -->
+
+        <DataGrid x:Name="dgDetalle"
+                  Grid.Row="2"
+                  AutoGenerateColumns="False"
+                  CanUserAddRows="False">
+
+            <DataGrid.Columns>
+
+                <DataGridTextColumn
+                    Header="Código"
+                    Binding="{Binding Codigo}"
+                    IsReadOnly="True"/>
+
+                <DataGridTextColumn
+                    Header="Producto"
+                    Width="*"
+                    Binding="{Binding Nombre}"
+                    IsReadOnly="True"/>
+
+                <DataGridTextColumn
+                    Header="Cantidad"
+                    Binding="{Binding Cantidad}"/>
+
+                <DataGridTextColumn
+                    Header="Precio"
+                    Binding="{Binding Precio,StringFormat=C}"
+                    IsReadOnly="True"/>
+
+                <DataGridTextColumn
+                    Header="Subtotal"
+                    Binding="{Binding Subtotal,StringFormat=C}"
+                    IsReadOnly="True"/>
+
+                <DataGridTemplateColumn Header="Eliminar">
+
+                    <DataGridTemplateColumn.CellTemplate>
+
+                        <DataTemplate>
+
+                            <Button Content="X"
+                    Width="30"
+                    Click="Eliminar_Click"/>
+
+                        </DataTemplate>
+
+                    </DataGridTemplateColumn.CellTemplate>
+
+                </DataGridTemplateColumn>
+
+            </DataGrid.Columns>
+
+        </DataGrid>
+
+        <!-- Totales -->
+
+        <Grid Grid.Row="3"
+              Margin="0,20,0,0">
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="250"/>
+            </Grid.ColumnDefinitions>
+
+            <StackPanel Orientation="Horizontal"
+            HorizontalAlignment="Left">
+
+                <Button x:Name="btnAnular"
+            Content="Anular venta"
+            Width="120"
+            Margin="5"
+            Click="btnAnular_Click"/>
+
+                <Button x:Name="btnPendiente"
+            Content="Guardar pendiente"
+            Width="140"
+            Margin="5"
+            Click="btnPendiente_Click"/>
+
+                <Button x:Name="btnCobrar"
+            Content="Cobrar e imprimir"
+            Width="150"
+            Margin="5"
+            Background="#0067C0"
+            Foreground="White"
+            Click="btnCobrar_Click"/>
+
+                <TextBlock x:Name="lblSubtotal"
+               Text="Subtotal: $0.00"/>
+
+                <TextBlock x:Name="lblIVA"
+               Text="IVA: $0.00"/>
+
+                <TextBlock x:Name="lblTotal"
+               Text="Total: $0.00"
+               FontSize="24"
+               FontWeight="Bold"
+               Foreground="#0067C0"/>
+
+            </StackPanel>
+
+        </Grid>
+
+    </Grid>
+
+</Window>
